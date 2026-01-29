@@ -1,4 +1,4 @@
-import NextImage from '../Image/NextImage';
+import NextImage from "../Image/NextImage";
 
 export default function SubMenuContact({}) {
   return (
@@ -18,8 +18,8 @@ export default function SubMenuContact({}) {
           <NextImage src="/images/email-icon.png" alt="Rootficus Email" />
         </div>
         <div>
-          <a className="sub-nav-link" href="mailto:support@rootficus.com">
-            support@rootficus.com
+          <a className="sub-nav-link" href="mailto:rootficus@gmail.com">
+            rootficus@gmail.com
           </a>
         </div>
       </div>

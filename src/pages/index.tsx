@@ -1,27 +1,27 @@
-import { Header } from '@/layout/header';
-import { Footer } from '@/layout/footer';
+import { Header } from "@/layout/header";
+import { Footer } from "@/layout/footer";
 
-import Head from 'next/head';
-import SliderOurSuccess from '@/component/slideroursuccess/SliderOurSucces';
-import TechnologiesTab from '@/component/technologiestab/TechnologiesTab';
-import FormTestimonial from '@/component/form/form';
-import Blogs from '@/component/blogs/blogs';
-import OurTeam from '@/component/our-team/our-team';
-import FrequentlyAsk from '@/component/frequently-ask/frequently-ask';
-import NextImage from '@/component/Image/NextImage';
+import Head from "next/head";
+import SliderOurSuccess from "@/component/slideroursuccess/SliderOurSucces";
+import TechnologiesTab from "@/component/technologiestab/TechnologiesTab";
+import FormTestimonial from "@/component/form/form";
+import Blogs from "@/component/blogs/blogs";
+import OurTeam from "@/component/our-team/our-team";
+import FrequentlyAsk from "@/component/frequently-ask/frequently-ask";
+import NextImage from "@/component/Image/NextImage";
 
 const jsonLdData = {
-  '@context': 'http://schema.org',
-  '@type': 'Organization',
-  name: 'Rootficus Information Technology',
-  description: 'Provider of IT solutions for businesses',
-  url: 'https://www.rootficus.com',
-  logo: 'https://www.rootficus.com/images/NEW-RF-WHITE.png',
+  "@context": "http://schema.org",
+  "@type": "Organization",
+  name: "Rootficus Information Technology",
+  description: "Provider of IT solutions for businesses",
+  url: "https://www.rootficus.com",
+  logo: "https://www.rootficus.com/images/NEW-RF-WHITE.png",
   contactPoint: {
-    '@type': 'ContactPoint',
-    email: 'support@rootficus.com',
-    telephone: '+91 9992593105',
-    contactType: 'Clients Support',
+    "@type": "ContactPoint",
+    email: "rootficus@gmail.com",
+    telephone: "+91 9992593105",
+    contactType: "Clients Support",
   },
 };
 
@@ -168,7 +168,7 @@ export default function Home({ ...props }) {
             <div className="col-xl-5 col-md-8">
               <div className="content">
                 <h1>
-                  <span>Let's Create</span> Your Dream <br /> Mobile App{' '}
+                  <span>Let's Create</span> Your Dream <br /> Mobile App{" "}
                   <span>Together</span>
                 </h1>
                 <p>
@@ -445,7 +445,7 @@ export default function Home({ ...props }) {
                   <p>
                     We offer bespoke application development services that
                     adequately address specific business operations and users’
-                    needs.{' '}
+                    needs.{" "}
                   </p>
                 </div>
               </div>
@@ -472,7 +472,7 @@ export default function Home({ ...props }) {
                 </p>
                 <div className="connect">
                   <a className="sec-btn btn-effect" href="#form">
-                    Connect with an Expert{' '}
+                    Connect with an Expert{" "}
                     <NextImage
                       src="/images/right-angle-arrow.png"
                       alt="Rootficus IT Company"
@@ -543,7 +543,8 @@ export default function Home({ ...props }) {
                   <h2>Custom App Development</h2>
                   <p>
                     Crafted to your specifications, our custom app development
-                    services cover iOS, Android, and cross-platform solutions.{' '}
+                    services cover iOS, Android, and cross-platform
+                    solutions.{" "}
                   </p>
                 </div>
               </div>

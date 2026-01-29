@@ -1,11 +1,11 @@
-import { Header } from '@/layout/header';
-import { Footer } from '@/layout/footer';
+import { Header } from "@/layout/header";
+import { Footer } from "@/layout/footer";
 
-import Head from 'next/head';
-import FormTestimonial from '@/component/form/form';
-import Blogs from '@/component/blogs/blogs';
-import OurTeam from '@/component/our-team/our-team';
-import NextImage from '@/component/Image/NextImage';
+import Head from "next/head";
+import FormTestimonial from "@/component/form/form";
+import Blogs from "@/component/blogs/blogs";
+import OurTeam from "@/component/our-team/our-team";
+import NextImage from "@/component/Image/NextImage";
 
 export default function CookiesPolicy({ ...props }) {
   return (
@@ -238,8 +238,8 @@ export default function CookiesPolicy({ ...props }) {
                 Punjab
               </p>
               <p>
-                Email:{' '}
-                <a href="mailto:support@rootficus.com">support@rootficus.com</a>
+                Email:{" "}
+                <a href="mailto:rootficus@gmail.com">rootficus@gmail.com</a>
               </p>
             </div>
           </div>

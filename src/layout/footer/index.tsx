@@ -1,6 +1,6 @@
-import Link from 'next/link';
-import { usePathname } from 'next/navigation';
-import { useState } from 'react';
+import Link from "next/link";
+import { usePathname } from "next/navigation";
+import { useState } from "react";
 
 function Footer() {
   const pathname = usePathname();
@@ -17,7 +17,7 @@ function Footer() {
                   <li>
                     <Link
                       className={`footer-menu-link ${
-                        pathname === '/ios-app-development' ? 'active-menu' : ''
+                        pathname === "/ios-app-development" ? "active-menu" : ""
                       }`}
                       href="/ios-app-development"
                     >
@@ -27,9 +27,9 @@ function Footer() {
                   <li>
                     <Link
                       className={`footer-menu-link ${
-                        pathname === '/android-app-development'
-                          ? 'active-menu'
-                          : ''
+                        pathname === "/android-app-development"
+                          ? "active-menu"
+                          : ""
                       }`}
                       href="/android-app-development"
                     >
@@ -39,7 +39,7 @@ function Footer() {
                   <li>
                     <Link
                       className={`footer-menu-link ${
-                        pathname === '/flutter-development' ? 'active-menu' : ''
+                        pathname === "/flutter-development" ? "active-menu" : ""
                       }`}
                       href="/flutter-development"
                     >
@@ -49,7 +49,7 @@ function Footer() {
                   <li>
                     <Link
                       className={`footer-menu-link ${
-                        pathname === '/web-development' ? 'active-menu' : ''
+                        pathname === "/web-development" ? "active-menu" : ""
                       }`}
                       href="/web-development"
                     >
@@ -69,7 +69,7 @@ function Footer() {
                   <li>
                     <Link
                       className={`footer-menu-link ${
-                        pathname === '/dev-ops-development' ? 'active-menu' : ''
+                        pathname === "/dev-ops-development" ? "active-menu" : ""
                       }`}
                       href="/dev-ops-development"
                     >
@@ -177,13 +177,15 @@ function Footer() {
                   <div className="row">
                     <div className="col-12">
                       <h3>Build your team:</h3>
-                      <a href="mailto:support@rootficus.com">
-                        support@rootficus.com
+                      <a href="mailto:rootficus@gmail.com">
+                        rootficus@gmail.com
                       </a>
                     </div>
                     <div className="col-12">
                       <h3>We are hiring:</h3>
-                      <a href="mailto:hr@rootficus.com">hr@rootficus.com</a>
+                      <a href="mailto:rootficus@gmail.com">
+                        rootficus@gmail.com
+                      </a>
                     </div>
                   </div>
                 </div>
@@ -284,7 +286,7 @@ function Footer() {
               <li>
                 <Link
                   className={`footer-menu-link ${
-                    pathname === '/privacy-policy' ? 'active-menu' : ''
+                    pathname === "/privacy-policy" ? "active-menu" : ""
                   }`}
                   href="/privacy-policy"
                 >
@@ -292,7 +294,7 @@ function Footer() {
                 </Link>
                 <Link
                   className={`footer-menu-link ${
-                    pathname === '/cookies-policy' ? 'active-menu' : ''
+                    pathname === "/cookies-policy" ? "active-menu" : ""
                   }`}
                   href="/cookies-policy"
                 >
@@ -300,7 +302,7 @@ function Footer() {
                 </Link>
                 <Link
                   className={`footer-menu-link ${
-                    pathname === '/term-and-conditions' ? 'active-menu' : ''
+                    pathname === "/term-and-conditions" ? "active-menu" : ""
                   }`}
                   href="/term-and-conditions"
                 >
