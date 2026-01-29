@@ -1,0 +1,19 @@
+<svg width="35" height="38" viewBox="0 0 35 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="calendar-days_svgrepo.com">
+<g id="Vector" filter="url(#filter0_d_209_161)">
+<path d="M5.36377 12.0834H28.8639M10.586 4.25V6.86112M23.6416 4.25V6.86112M9.28046 16.0001H11.8916M15.8083 16.0001H18.4194M22.3361 16.0001H24.9472M9.28046 19.9167H11.8916M15.8083 19.9167H18.4194M22.3361 19.9167H24.9472M9.28046 23.8334H11.8916M15.8083 23.8334H18.4194M22.3361 23.8334H24.9472M9.54157 27.7501H24.6861C26.1485 27.7501 26.8797 27.7501 27.4382 27.4655C27.9295 27.2152 28.329 26.8157 28.5793 26.3244C28.8639 25.7659 28.8639 25.0347 28.8639 23.5723V11.0389C28.8639 9.57655 28.8639 8.84537 28.5793 8.28683C28.329 7.7955 27.9295 7.39605 27.4382 7.14572C26.8797 6.86112 26.1485 6.86112 24.6861 6.86112H9.54157C8.07921 6.86112 7.34802 6.86112 6.78947 7.14572C6.29815 7.39605 5.8987 7.7955 5.64837 8.28683C5.36377 8.84537 5.36377 9.57655 5.36377 11.0389V23.5723C5.36377 25.0347 5.36377 25.7659 5.64837 26.3244C5.8987 26.8157 6.29815 27.2152 6.78947 27.4655C7.34802 27.7501 8.0792 27.7501 9.54157 27.7501Z" stroke="#F9F9F9" stroke-width="2.61112" stroke-linecap="round" shape-rendering="crispEdges"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_d_209_161" x="0.0581055" y="2.94434" width="34.1113" height="34.1113" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="4"/>
+<feGaussianBlur stdDeviation="2"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_209_161"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_209_161" result="shape"/>
+</filter>
+</defs>
+</svg>

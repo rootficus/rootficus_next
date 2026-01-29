@@ -1,0 +1,386 @@
+.portfolio-banner h2 {
+  color: var(--txt-white);
+  text-align: center;
+  font-family: var(--main-font);
+  font-size: 65px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 87.984px;
+  margin-bottom: 40px;
+}
+
+.portfolio-banner {
+  background: url(/images/portfolio-banner.gif);
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding-top: 270px;
+  padding-bottom: 120px;
+  border-radius: 0 0 60px 60px;
+}
+
+.portfolio-banner .content-wrapper {
+  width: 100%;
+  max-width: 1210px;
+  margin: auto;
+}
+
+.performance {
+  margin-top: 100px;
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+}
+
+.performance .content {
+  border-radius: 30px;
+  border: 1px solid #FFF;
+  background: rgba(0, 0, 0, 0.10);
+  padding: 40px;
+  width: 100%;
+  max-width: 322px;
+  text-align: center;
+}
+
+.portfolio-banner p {
+  color: var(--txt-white);
+  text-align: center;
+  font-family: var(--main-font);
+  font-size: 22px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 180%;
+}
+
+.performance .content h3 {
+  color: var(--txt-white);
+  font-family: var(--main-font);
+  font-size: 60px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+}
+
+.performance .content h3 span {
+  color: var(--txt-yellow);
+}
+
+.portfolio-page .home-banner .image {
+  padding: 0;
+  background: transparent;
+}
+
+.portfolio-page .home-banner .image img {
+  height: 750px;
+  border-radius: 250px 0 250px 0;
+}
+
+.portfolio-tabs .icon {
+  display: block;
+  width: 60px;
+  height: 60px;
+}
+
+.portfolio-tabs .icon img {
+
+  width: 100%;
+  border-radius: 0px;
+  height: 100%;
+}
+
+
+
+.our-success .portfolio-tabs .app a {
+  font-size: 28px;
+}
+
+.our-success .portfolio-tabs .web-name {
+  font-size: 48px;
+  padding: 0 20px;
+}
+
+.portfolio-tabs.active .portfolio_tab_block {
+  display: block;
+}
+
+.portfolio_tab_menu .active {
+  background: var(--secondary-color);
+  color: var(--txt-white);
+  border-color: var(--secondary-color);
+}
+
+.portfolio_tab_menu a:hover {
+  background: var(--secondary-color);
+  color: var(--txt-white);
+  border-color: var(--secondary-color);
+}
+
+.portfolio_tab_block .about-project {
+  padding: 25px;
+  display: flex;
+}
+
+.portfolio_tab_block .about-project h3 {
+  color: var(--txt-white);
+  font-family: var(--main-font);
+  font-size: 22px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  letter-spacing: 0.99px;
+}
+
+.portfolio_tab_block .about-project p {
+  font-family: var(--main-font);
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 180%;
+}
+
+ul#portfolio_content_res_menu {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 0;
+  list-style: none;
+  gap: 20px;
+}
+
+.portfolio_tab_menu a {
+  color: var(--txt-white);
+  font-family: var(--main-font);
+  border: 1px solid var(--txt-white);
+  font-size: 28px;
+  font-weight: 500;
+  text-decoration: none;
+  cursor: pointer;
+  padding: 20px 30px;
+  display: inline-block;
+  border-radius: 50px;
+}
+
+.portfolio-tabs img {
+  width: 100%;
+  border-radius: 30px;
+  height: 470px;
+  object-fit: cover;
+}
+
+.portfolio-tabs .app img {
+  width: 250px;
+  border-radius: 0;
+  height: auto;
+}
+
+.portfolio-tabs .slick-slidee {
+  margin: 0;
+}
+
+.portfolio_tab_block {
+  display: none;
+  border-radius: 30px;
+  background: rgba(0, 0, 0, 0.20);
+}
+
+.portfolio_tab_block.active {
+  display: block;
+}
+
+.portfolio-tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+}
+
+@media (max-width:1750px) {
+  .portfolio-page .our-success {
+    margin-top: 0;
+  }
+
+  .portfolio-banner {
+    padding-top: 170px;
+  }
+
+  .portfolio-banner h2 {
+    font-size: 48px;
+    line-height: 65px;
+    margin-bottom: 20px;
+  }
+
+  .portfolio-banner p {
+    font-size: 18px;
+  }
+
+  .performance {
+    margin-top: 70px;
+    gap: 40px;
+  }
+
+  .performance .content {
+    padding: 30px;
+  }
+
+  .portfolio-tabs {
+    gap: 30px;
+  }
+
+  .portfolio-tabs .slide .explore-website img {
+    width: 170px;
+  }
+
+  .portfolio-tabs .explore-website {
+    right: 20px;
+    bottom: 20px;
+  }
+
+  .portfolio-tabs .slider-content-app {
+    bottom: 20px;
+    right: 20px;
+  }
+
+  .portfolio-tabs .app img {
+    width: 180px;
+  }
+
+  .portfolio-tabs .app {
+    border-radius: 20px;
+  }
+
+  .portfolio-page .home-banner .image img {
+    height: 520px;
+  }
+
+  .portfolio-tabs .icon {
+    width: 40px;
+    height: 40px;
+  }
+
+  .portfolio_tab_menu a {
+    font-size: 18px;
+  }
+
+  .portfolio-tabs .slider-content {
+    top: 70px;
+  }
+
+  .our-success .portfolio-tabs .app a {
+    font-size: 18px;
+    line-height: 42px;
+  }
+
+  .portfolio-tabs .website {
+    font-size: 18px;
+    padding: 5px 10px;
+  }
+
+  .our-success .portfolio-tabs .web-name {
+    font-size: 34px;
+  }
+
+  .portfolio-tabs img {
+    border-radius: 30px;
+  }
+
+  .portfolio-tabs img {
+    height: 360px;
+  }
+}
+
+@media (max-width:1024px) {
+  .portfolio-tabs {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width:767px) {
+  .portfolio-banner {
+    padding-top: 140px;
+    padding-bottom: 50px;
+  }
+
+  .portfolio-banner h2 {
+    font-size: 30px;
+    line-height: 135%;
+  }
+
+  .portfolio-banner p {
+    font-size: 16px;
+  }
+
+  .portfolio_tab_block .about-project {
+    flex-direction: column;
+    text-align: left;
+  }
+
+  .portfolio_tab_block .about-project svg {
+    display: none;
+  }
+
+  .performance {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .portfolio-tabs img {
+    height: 250px;
+  }
+
+  ul#portfolio_content_res_menu {
+    gap: 15px;
+    padding: 30px 0;
+    overflow: scroll;
+    justify-content: flex-start;
+  }
+
+  .portfolio_tab_menu a {
+    font-size: 14px;
+    border: 2px solid var(--txt-white);
+    display: block;
+    border-radius: 50px;
+    padding: 10px 30px;
+  }
+
+  .portfolio_tab_menu .active {
+    border: 2px solid var(--secondary-color);
+    width: max-content;
+  }
+
+  .our-success .portfolio-tabs .app a {
+    font-size: 18px;
+    line-height: 28px;
+  }
+
+  .portfolio-tabs .website {
+    font-size: 14px;
+  }
+
+  .portfolio-tabs .icon {
+    width: 25px;
+    height: 25px;
+  }
+
+  .portfolio-tabs .slider-content {
+    top: 40px;
+  }
+
+  .our-success .portfolio-tabs .website img {
+    height: 100%;
+    width: 100%;
+  }
+
+  .portfolio-tabs {
+    gap: 30px;
+  }
+
+  .our-success .portfolio-tabs .web-name {
+    font-size: 18px;
+  }
+
+  .portfolio-tabs .slider-content-app {
+    right: 50%;
+  }
+
+  .portfolio-tabs .explore-website {
+    right: 50%;
+  }
+}

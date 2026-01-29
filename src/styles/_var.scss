@@ -1,0 +1,33 @@
+$xxxl: 1759px;
+$xxl: 1399px;
+$xl: 1199px;
+$lg: 991px;
+$md: 767px;
+$sm: 575px;
+
+$font-seconde: "Permanent Marker", cursive;
+
+$primary: #ff0000;
+$secondary: #0f253a;
+
+
+@mixin btn {
+    padding: 20px 30px;
+    font-size: 18px;
+    font-weight: 700;
+    color: #000;
+    text-decoration: none;
+    text-transform: uppercase;
+    display: inline-block;
+
+    @media (max-width: $sm) {
+        padding: 10px 15px;
+        font-size: 10px;
+    }
+}
+
+@mixin flex-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

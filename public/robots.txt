@@ -1,0 +1,7 @@
+user-agent: *
+
+Disallow: /?fbclid=
+Disallow: /*?attachment_id=
+Disallow: /*?msg=cafbc
+
+sitemap: https://rootficus.com/sitemap.xml
